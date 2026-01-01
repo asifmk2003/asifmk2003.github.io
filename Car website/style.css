@@ -1,0 +1,353 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+}
+
+/* Navbar container */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(5, 5, 19);
+    padding: 15px 50px;
+}
+
+/* Logo */
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Navigation links */
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+/* Each link */
+.nav-links li {
+    margin-left: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+/* Hover effect */
+.nav-links a:hover {
+    color: #1c69d4; /* BMW blue */
+}
+
+/* -- Hero / Wallpaper --*/
+.supercar {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url("BMW\ New\ 2025.jpg");
+    background-attachment: fixed;
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+}
+
+.supercar h1 {
+    font-size:70px;
+    letter-spacing:5px;
+}
+
+.supercar p {
+    margin-top:10px;
+    font-size:18px;
+}
+
+/* PROFILE SECTION */
+.profile {
+    padding:60px 10%;
+    display:flex;
+    align-items:center;
+    gap:40px;
+}
+
+.profile img {
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    object-fit:cover;
+    box-shadow:0 10px 25px rgba(0,0,0,0.3);
+    transition: 0.6s;
+}
+
+.profile img:hover {
+    transform: 0.5;
+    box-shadow: 0 10px 25px rgb(88, 88, 88);
+}
+
+.profile h2 {
+    font-size:32px;
+    margin-bottom:10px;
+}
+
+.profile p {
+    color:#555;
+    line-height:1.5;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+/* SHOES GALLERY */
+.gallery {
+    padding:60px 10%;
+    background:#f5f5f5;
+}
+
+.gallery h2 {
+    text-align:center;
+    font-size:36px;
+    margin-bottom:40px;
+}
+
+.car {
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap:30px;
+}
+
+.card {
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    transition:transform 0.3s;
+}
+
+.card:hover {
+    transform:translateY(-10px);
+}
+
+.card img {
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card h3 {
+    padding:15px;
+}
+
+.card p {
+    padding:0 15px 20px;
+    color:#666;
+}
+
+.story-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 80px;
+    gap: 40px;
+}
+
+/* Image box */
+.image-box {
+    flex: 1;
+}
+
+.image-box img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Text box */
+.text-box {
+    flex: 1;
+}
+
+.text-box h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.text-box p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    color: #333;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+@media (max-width: 768px) {
+    .story-section {
+        flex-direction: column;
+        padding: 40px 20px;
+    }
+}
+
+.video-section {
+    position: relative;
+    width: 100%;
+    height: 60vh;
+    overflow: hidden;
+}
+
+.video-section video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Text overlay */
+.overlay-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+    background: rgba(0, 0, 0, 0.4);
+    padding: 20px 30px;
+    border-radius: 10px;
+}
+
+.overlay-text h1 {
+    font-size: 40px;
+}
+
+.overlay-text p {
+    font-size: 18px;
+}
+
+body {
+    background-color: #c2c2c2;
+}
+
+/* Common section styling */
+.about-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 100px;
+    gap: 50px;
+}
+
+/* Reverse layout */
+.about-section.reverse {
+    flex-direction: row-reverse;
+}
+
+/* Image */
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+/* Text */
+.about-text {
+    flex: 1;
+}
+
+.about-text h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #333;
+}
+
+@media (max-width: 768px) {
+    .about-section,
+    .about-section.reverse {
+        flex-direction: column;
+        padding: 40px 20px;
+    }
+}
+
+/* Hero Section */
+.hero-video {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* Background Video */
+.hero-video video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: translate(-50%, -50%);
+}
+
+/* Dark overlay */
+.hero-video::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+}
+
+/* Text content */
+.hero-content {
+    position: relative;
+    z-index: 2;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 60px;
+    letter-spacing: 3px;
+}
+
+.hero-content p {
+    font-size: 22px;
+    margin: 15px 0 30px;
+}
+
+/* Button */
+.btn {
+    text-decoration: none;
+    color: white;
+    border: 2px solid white;
+    padding: 12px 30px;
+    font-size: 16px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    backdrop-filter: blur(25px); /* BMW M Blue */
+    border-color: #1c69d4;
+    color: blue;
+    border-radius: 10px;
+}
+
+/* FOOTER */
+footer {
+    background:rgb(8, 8, 8);
+    color:white;
+    text-align:center;
+    padding:20px;
+}
